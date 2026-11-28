@@ -24,7 +24,7 @@
   ],
   "format_started": true,
   "format_unparsed_alert": false,
-  "last_heartbeat": "20261127",
+  "last_heartbeat": "20261128",
   "notified_venues": [
     "ALLU Cinemas: Kokapet",
     "ART CINEMAS: Vanasthalipuram",
@@ -52,7 +52,7 @@
   "possible_alert_sent": true,
   "priority_calls_made": 1,
   "url_pref": {
-    "buy": 1,
+    "buy": 0,
     "movie": 1
   }
 }
