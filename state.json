@@ -1,6 +1,6 @@
 {
   "call_made": true,
-  "consecutive_errors": 4,
+  "consecutive_errors": 5,
   "discovered_codes": [
     "ET00439706",
     "ET00526306"
@@ -24,7 +24,7 @@
   ],
   "format_started": true,
   "format_unparsed_alert": false,
-  "last_heartbeat": "20261203",
+  "last_heartbeat": "20261205",
   "notified_venues": [
     "ALLU Cinemas: Kokapet",
     "ART CINEMAS: Vanasthalipuram",
