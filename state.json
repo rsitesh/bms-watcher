@@ -1,11 +1,11 @@
 {
   "call_made": true,
-  "consecutive_errors": 5,
+  "consecutive_errors": 6,
   "discovered_codes": [
     "ET00439706",
     "ET00526306"
   ],
-  "error_alert_sent": false,
+  "error_alert_sent": true,
   "format_pages": [
     "ET00439706|20261217",
     "ET00439706|20261218",
