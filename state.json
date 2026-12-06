@@ -1,11 +1,11 @@
 {
   "call_made": true,
-  "consecutive_errors": 7,
+  "consecutive_errors": 0,
   "discovered_codes": [
     "ET00439706",
     "ET00526306"
   ],
-  "error_alert_sent": true,
+  "error_alert_sent": false,
   "format_pages": [
     "ET00439706|20261217",
     "ET00439706|20261218",
@@ -24,12 +24,15 @@
   ],
   "format_started": true,
   "format_unparsed_alert": false,
-  "last_heartbeat": "20261205",
+  "last_heartbeat": "20261206",
   "notified_venues": [
+    "AAA Cinemas: Ameerpet",
     "ALLU Cinemas: Kokapet",
     "ART CINEMAS: Vanasthalipuram",
     "Aparna Cinemas: Nallagandla",
     "Aparna Cinemas: Shamshabad",
+    "Asian Cinemart: RC Puram",
+    "Asian Radhika Multiplex: ECIL",
     "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
     "Cinepolis: Lulu Mall, Hyderabad",
     "Cinepolis: Mantra Mall, Attapur",
