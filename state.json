@@ -1,6 +1,6 @@
 {
   "call_made": true,
-  "consecutive_errors": 1,
+  "consecutive_errors": 0,
   "discovered_codes": [
     "ET00439706",
     "ET00526306"
@@ -60,6 +60,6 @@
   "priority_calls_made": 1,
   "url_pref": {
     "buy": 1,
-    "movie": 1
+    "movie": 0
   }
 }
