@@ -14,18 +14,21 @@
   ],
   "format_shows": [
     "20261217|10:55 AM|ET00526306",
+    "20261217|11:00 AM|ET00526306",
     "20261217|11:05 AM|ET00526306",
     "20261217|11:25 PM|ET00526306",
+    "20261217|11:35 PM|ET00526306",
     "20261217|2:10 PM|ET00526306",
     "20261217|5:15 PM|ET00526306",
     "20261217|8:00 AM|ET00526306",
+    "20261217|8:00 PM|ET00526306",
     "20261217|8:20 PM|ET00526306",
     "20261218|8:00 AM|ET00526306",
     "20261218|8:20 AM|ET00526306"
   ],
   "format_started": true,
   "format_unparsed_alert": false,
-  "last_heartbeat": "20261206",
+  "last_heartbeat": "20261208",
   "notified_venues": [
     "AAA Cinemas: Ameerpet",
     "ALLU Cinemas: Kokapet",
@@ -54,12 +57,13 @@
     "PVR: Atrium Gachibowli, Hyderabad",
     "PVR: Next Galleria Mall, Panjagutta",
     "PVR: RK Cineplex, Hyderabad",
-    "Prasads Multiplex: Hyderabad"
+    "Prasads Multiplex: Hyderabad",
+    "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri"
   ],
   "possible_alert_sent": true,
   "priority_calls_made": 1,
   "url_pref": {
-    "buy": 1,
+    "buy": 0,
     "movie": 0
   }
 }
